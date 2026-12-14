@@ -25,10 +25,15 @@ header h1{font:400 clamp(34px,6vw,58px)/1.02 "Archivo Black",Inter,sans-serif;ma
 header p{margin:0 0 22px;max-width:60ch;font-size:17px}
 
 .ctrl{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px;position:relative}
-.sug{margin:14px 0 0;font-size:15px;position:relative}.sug a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;background:#1b1530;color:#fff;font-weight:600;text-decoration:none;margin-right:10px}.sug span{opacity:.75;font-size:14px}
+.sug{margin:14px 0 0;font-size:15px;position:relative}.sug a{display:inline-flex;margin-bottom:8px;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;background:light-dark(#1b1530,#ffe9f6);color:light-dark(#fff,#1b1530);font-weight:600;text-decoration:none;margin-right:10px}.sug a.alt{background:transparent;color:inherit;border:2px solid currentColor}.sug span{opacity:.75;font-size:14px}
 .ctrl input,.ctrl select{width:100%;min-height:50px;border:2px solid #1b1530;border-radius:12px;padding:10px 14px;font-size:16px;background:#fff;color:#1b1530}
 @media(max-width:600px){.ctrl{grid-template-columns:1fr}}
 </style>
+<style>
+.credit{background:light-dark(#1b1530,#0b0910);color:#fff;font-size:15px;padding:11px 0}
+.credit p{margin:0}.credit a{color:#fff}
+</style>
+<div class="credit"><div class="wrap"><p>A lista original foi criada e compilada por <b>Camila Rosa</b> (hicamilarosa@gmail.com). Esta página é uma versão reorganizada para facilitar a busca, com crédito a ela.</p></div></div>
 <header>
   <div class="wrap">
     <h1>Fornecedores para artistas</h1>
@@ -37,7 +42,7 @@ header p{margin:0 0 22px;max-width:60ch;font-size:17px}
       <input id="q" type="search" placeholder="Busque por nome, produto, cidade… (ex.: holográfico, sem pedido mínimo)" aria-label="Buscar">
       <select id="uf" aria-label="Estado"><option value="">Todos os estados</option></select>
     </div>
-    <p class="sug"><a href="https://docs.google.com/forms/d/e/1FAIpQLScYYwuAEXJraintllufk9qwXa3OYd9RBxpMUc7ymAVjLq7zig/viewform" target="_blank" rel="noopener">+ Sugerir um fornecedor</a> <span id="src"></span></p>
+    <p class="sug"><a href="https://docs.google.com/forms/d/e/1FAIpQLScYYwuAEXJraintllufk9qwXa3OYd9RBxpMUc7ymAVjLq7zig/viewform" target="_blank" rel="noopener">+ Sugerir um fornecedor</a><a class="alt" href="https://docs.google.com/forms/d/e/1FAIpQLSd9HVk3mrk2LByBbGUQXYluyIMIsf2ausnkP1jrFj7F0SChuw/viewform" target="_blank" rel="noopener">Sugerir melhoria no site</a> <span id="src"></span></p>
   </div>
 </header>
 
@@ -87,8 +92,8 @@ footer{background:#0078bf;color:#fff;padding:30px 0 40px;font-size:15px}
 footer a{color:#fff}footer p{margin:0 0 8px;max-width:75ch}
 </style>
 <footer><div class="wrap">
-  <p><b>Lista original compilada por Camila Rosa.</b> Contato da autora: hicamilarosa@gmail.com</p>
-  <p>Conhece um fornecedor que não está aqui ou viu um contato errado? <a href="https://docs.google.com/forms/d/e/1FAIpQLScYYwuAEXJraintllufk9qwXa3OYd9RBxpMUc7ymAVjLq7zig/viewform" target="_blank" rel="noopener">Mande pelo formulário de sugestões</a>. As sugestões são revisadas antes de entrar na lista.</p>
+  <p><b>Lista original criada e compilada por Camila Rosa.</b> Contato da autora: hicamilarosa@gmail.com</p>
+  <p>Conhece um fornecedor que não está aqui ou viu um contato errado? <a href="https://docs.google.com/forms/d/e/1FAIpQLScYYwuAEXJraintllufk9qwXa3OYd9RBxpMUc7ymAVjLq7zig/viewform" target="_blank" rel="noopener">Mande pelo formulário de sugestões</a>. As sugestões são revisadas antes de entrar na lista. Ideias para melhorar o site vão no <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9HVk3mrk2LByBbGUQXYluyIMIsf2ausnkP1jrFj7F0SChuw/viewform" target="_blank" rel="noopener">formulário de melhorias</a>.</p>
   <p>Esta é uma versão reorganizada para facilitar a busca. Os contatos vêm da lista original e podem ter mudado — confirme preços e prazos direto com cada fornecedor.</p>
 </div></footer>
 <div id="toast" role="status"></div>
